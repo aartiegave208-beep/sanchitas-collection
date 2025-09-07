@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sanchita's Collection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Sanchita's Collection" class="logo">
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="{{ url_for('home') }}" class="nav-link">Home</a></li>
+                    <li><a href="{{ url_for('about') }}" class="nav-link">About</a></li>
+                    <li><a href="{{ url_for('collection') }}" class="nav-link">Collection</a></li>
+                    <li><a href="{{ url_for('contact') }}" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Content -->
+    <section class="container">
+        <div class="about-content">
+            <h1>About Sanchita's Collection</h1>
+            <p>Welcome to Sanchita's Collection, where elegance meets affordability. We specialize in creating beautiful imitation jewelry that allows everyone to express their unique style without compromising on quality or breaking the bank.</p>
+            
+            <p>Our journey began with a passion for beautiful accessories and a vision to make stunning jewelry accessible to all. Each piece in our collection is carefully selected and crafted to ensure it meets our high standards of beauty and durability.</p>
+            
+            <p>At Sanchita's Collection, we believe that jewelry is more than just an accessory – it's a way to express your personality, celebrate special moments, and feel confident every day. Whether you're looking for everyday pieces or something special for a celebration, we have the perfect jewelry for you.</p>
+            
+            <p>We pride ourselves on excellent customer service and are always here to help you find the perfect piece or create something custom just for you.</p>
+        </div>
+    </section>
+</body>
+</html>

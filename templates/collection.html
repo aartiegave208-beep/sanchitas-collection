@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection - Sanchita's Collection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Sanchita's Collection" class="logo">
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="{{ url_for('home') }}" class="nav-link">Home</a></li>
+                    <li><a href="{{ url_for('about') }}" class="nav-link">About</a></li>
+                    <li><a href="{{ url_for('collection') }}" class="nav-link">Collection</a></li>
+                    <li><a href="{{ url_for('contact') }}" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Collection Header -->
+    <section class="hero">
+        <div class="container">
+            <h1>Our Complete Collection</h1>
+            <p>Browse through our entire range of beautiful imitation jewelry pieces</p>
+        </div>
+    </section>
+
+    <!-- Collection Gallery -->
+    <section class="container">
+        {% if products %}
+            <div class="collection-grid">
+                {% for product in products %}
+                <div class="collection-item">
+                    <img src="{{ url_for('static', filename='images/products/' + product) }}" alt="Jewelry Design" class="collection-image">
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div style="text-align: center; padding: 3rem;">
+                <h2>No Products Yet</h2>
+                <p>Please add your jewelry images to the static/images/products/ folder to display your collection.</p>
+                <a href="{{ url_for('contact') }}" class="cta-button">Contact Us for Custom Orders</a>
+            </div>
+        {% endif %}
+    </section>
+
+    <!-- Call to Action -->
+    <section style="background-color: #f8f9fa; padding: 3rem 0; text-align: center; margin-top: 3rem;">
+        <div class="container">
+            <h2>Love What You See?</h2>
+            <p>Contact us to inquire about any piece or place an order</p>
+            <a href="{{ url_for('contact') }}" class="cta-button">Get in Touch</a>
+        </div>
+    </section>
+</body>
+</html>
